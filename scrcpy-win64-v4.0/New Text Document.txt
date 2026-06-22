@@ -1,0 +1,1 @@
+scrcpy --new-display=1920x1080 --start-app=org.videolan.vlc
